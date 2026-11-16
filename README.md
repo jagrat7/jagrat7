@@ -40,6 +40,7 @@ Software Engineer currently based in NYC. I have mostly worked as a full-stack d
 - **[infrared-snooze-theme](https://github.com/jagrat7/omarchy-infrared-snooze-theme)**: warm, dimmed dark Omarchy theme for winding down before bed. No blue tones, just reds and embers
 - **[omarchy-view](https://github.com/jagrat7/omarchy-view)**: workspace overview with live window previews for the Omarchy shell
 - **[omarchy-tts-local](https://github.com/jagrat7/omarchy-tts)**: Omarchy plugin to highlight anything, press a key, hear it. Pluggable local and cloud voices
+- **[t3code-thememaxed](https://github.com/jagrat7/omarchy-t3code-thememaxed)**: Omarchy plugin that gives T3 Code the desktop's whole look: system font, Hyprland corners and borders, shell menus, and the theme's wallpaper. Follows every theme switch
 
 ### Other projects
 - **[adaptive-streetLights](https://github.com/jagrat7/AdaptiveStreetLights)**: street lights that predict pedestrian density hour-by-hour (MAPE-K on AWS) and dim ahead of time to save energy
