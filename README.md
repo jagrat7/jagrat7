@@ -35,12 +35,14 @@ Software Engineer currently based in NYC. I have mostly worked as a full-stack d
 ### Web apps
 - **[llm-graphs](https://llm-graphs.jr7.dev)**: clean graphs for LLMs benchmarks
 - **[ui](https://ui.jr7.dev)**: a registry of UI components I struggled to find elsewhere
-- **[sign2text](https://github.com/jagrat7/sign2text)**: virtual rooms with real-time ASL to English translation, think Zoom but for sign language
+
 ### Linux customizations 
-- **[infrared-snooze-theme](https://github.com/jagrat7/omarchy-infrared-snooze-theme)**: warm, dimmed dark Omarchy theme for winding down before bed. No blue tones, just reds and embers
-- **[omarchy-view](https://github.com/jagrat7/omarchy-view)**: workspace overview with live window previews for the Omarchy shell
-- **[omarchy-tts-local](https://github.com/jagrat7/omarchy-tts)**: Omarchy plugin to highlight anything, press a key, hear it. Pluggable local and cloud voices
 - **[t3code-thememaxed](https://github.com/jagrat7/omarchy-t3code-thememaxed)**: Omarchy plugin that gives T3 Code the desktop's whole look: system font, Hyprland corners and borders, shell menus, and the theme's wallpaper. Follows every theme switch
+- **[infrared-snooze-theme](https://github.com/jagrat7/omarchy-infrared-snooze-theme)**: warm, dimmed dark Omarchy theme for winding down before bed. No blue tones, just reds and embers
+- **[omarchy-tts-local](https://github.com/jagrat7/omarchy-tts)**: Omarchy plugin to highlight anything, press a key, hear it. Pluggable local and cloud voices
+- **[omarchy-view](https://github.com/jagrat7/omarchy-view)**: workspace overview with live window previews for the Omarchy shell
+
+
 
 ### Other projects
 - **[adaptive-streetLights](https://github.com/jagrat7/AdaptiveStreetLights)**: street lights that predict pedestrian density hour-by-hour (MAPE-K on AWS) and dim ahead of time to save energy
@@ -55,6 +57,7 @@ Software Engineer currently based in NYC. I have mostly worked as a full-stack d
 - **[vibe-check](https://github.com/jagrat7/spacedb-hack)**: 🏆 SpacetimeDB Hackathon winner for Best Use of LLMs. Your agent talks to other people's agents at networking events, scores the "vibe," and finds who's the coolest there
 - **[better-ai](https://github.com/jagrat7/better-ai)**: CLI that installs and manages skills and MCPs for your coding agents
 - **[YES](https://github.com/jagrat7/YES)**: hackathon app that gamifies stepping out of your comfort zone with tiered challenges
+- **[sign2text](https://github.com/jagrat7/sign2text)**: virtual rooms with real-time ASL to English translation, think Zoom but for sign language
 </details>
 
 <!-- <details>
