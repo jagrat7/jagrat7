@@ -60,6 +60,7 @@ Software Engineer currently based in NYC. I have mostly worked as a full-stack d
 - **[sign2text](https://github.com/jagrat7/sign2text)**: virtual rooms with real-time ASL to English translation, think Zoom but for sign language
 </details>
 
+[![@jagrat7's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=jagrat7&theme=2)](https://git-wrapped.com/2026/jagrat7)
 <!-- <details>
 <summary><b>Honorable mentions</b></summary>
 
