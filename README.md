@@ -33,7 +33,7 @@ Software Engineer currently based in NYC. I have mostly worked as a full-stack d
 ![GitHub stars](https://img.shields.io/github/stars/jagrat7/linux-wallpaper-engine?style=flat-square&label=%E2%AD%90&labelColor=21262d&color=21262d) ![GitHub downloads](https://img.shields.io/github/downloads/jagrat7/linux-wallpaper-engine/total?style=flat-square&label=%E2%AC%87&labelColor=21262d&color=21262d)
 
 ### Web apps
-- **[AI Empirically](https://aiempirically.fyi)**: The easiest way to find out which AI model is best for each task. Clean graphs and examples for LLMs.
+- **[AI Empirically](https://aiempirically.fyi)**: The easiest way to find out which AI model is best for each task. Clean graphs and examples for gen ai.
 - **[ui](https://ui.jr7.dev)**: a registry of UI components I struggled to find elsewhere
 
 ### Linux customizations 
